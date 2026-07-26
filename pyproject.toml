@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "larzstate"
+version = "0.1.0"
+description = "Durable, resumable workflows with retries and saga compensation, plus a finite state machine. Pure Python, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "larz-scripter" }]
+keywords = [
+    "workflow", "workflow-engine", "saga", "state-machine", "fsm", "durable",
+    "orchestration", "resumable", "compensation", "temporal-alternative",
+    "zero-dependency", "pure-python",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Distributed Computing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/larz-scripter/larzstate"
+Repository = "https://github.com/larz-scripter/larzstate"
+Documentation = "https://github.com/larz-scripter/larzstate#readme"
+Issues = "https://github.com/larz-scripter/larzstate/issues"
+
+[tool.setuptools]
+packages = ["larzstate"]
